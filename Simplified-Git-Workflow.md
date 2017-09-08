@@ -40,6 +40,10 @@ To update your pull request with changes, simply continue making commits in your
 
 1. ```git checkout master```
 2. ```git pull --rebase origin master```
+
+*If there are conflicts with master use the following command*
+- ```git checkout . && git reset --hard origin/master```
+
 3. ```git checkout feature-my-new-feature```
 4. ```git rebase master```
      - Solve any conflicts, then ```git rebase --continue``` until done.

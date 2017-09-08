@@ -1,5 +1,3 @@
-## Simplified git Workflow
-
 #### Starting a New Feature
 
 1. ```git checkout master```
